@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude-seo skill
+.claude-seo-skill/.venv/
+.claude-seo-skill/__pycache__/
+.claude-seo-skill/scripts/__pycache__/
+.claude-seo-skill/.git/
