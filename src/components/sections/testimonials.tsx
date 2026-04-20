@@ -36,7 +36,6 @@ export function TestimonialCarousel() {
               transition={{
                 duration: 0.25,
                 ease: "easeOut",
-                exit: { duration: 0.15 },
               }}
               className="text-center"
             >
